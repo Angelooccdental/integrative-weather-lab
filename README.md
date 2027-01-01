@@ -61,3 +61,10 @@ A dedicated feature branch isolates unfinished work from the stable `main` branc
 - [ ] Screenshot showing the HTTP error test
 - [ ] Screenshot/evidence of the merged Pull Request
 - [ ] Short lab report PDF containing the screenshots
+## Feature Branch Development
+
+Weather API integration was developed in the
+feat/weather-api-integration branch.
+
+The application uses the Open-Meteo API to retrieve
+weather information asynchronously.
